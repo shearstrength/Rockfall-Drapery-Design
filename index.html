@@ -846,7 +846,7 @@ function calculate() {
     const Li = (s * gammaD) / Math.cos(theta0); // m
     const P1 = Rstab * Math.cos(rad(90) - theta0); // kN
     const P = Math.max(P1, P2); // kN
-    const Ls = ((P * gammaT) / (Math.PI * phidrill * taulim)) / 1000; // m
+    const Ls = ((P * gammaT) / (Math.PI * phidrill * taulim)); // m
     const Lt = Ls + Li + Lp; // m
     const Lt_final = Math.round((Math.ceil(Lt * 100) / 100) / 0.5) * 0.5; // m
 
