@@ -314,7 +314,7 @@
   /* KPI Summary Cards */
   .kpi-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
     margin-bottom: 20px;
   }
@@ -580,7 +580,7 @@
     .inputs-col .input-row {
       grid-template-columns: 38px 56px 38px 1fr;
       gap: 16px;
-      padding: 2.3px 0;
+      padding: 2px 0;
     }
     .inputs-col .sym {
       font-size: 9px;
@@ -617,10 +617,10 @@
       width: 100%;
       border: 1px solid var(--border);
       box-shadow: none;
-      padding: 14px 16px;
+      padding: 12px 12px;
     }
     .kpi-grid {
-      grid-template-columns: repeat(4, 1fr) !important;
+      grid-template-columns: repeat(3, 1fr) !important;
       gap: 10px;
       break-inside: avoid;
       page-break-inside: avoid;
@@ -723,54 +723,54 @@
 
         <!-- 1. Rock Slope -->
         <section class="card">
-          <div class="section-head"><span class="sec-num">1</span> Rock Slope &amp; Seismic Actions</div>
+          <div class="section-head"><span class="sec-num">1</span> Rock Slope &amp; Geometry Inputs</div>
           <div class="section-note">Geometric, joint shear strength (Barton-Bandis), and pseudo-static parameters.</div>
           <div class="input-list">
             <div class="input-row">
               <span class="sym">&beta;</span>
-              <input type="number" step="any" id="beta" value="65">
+              <input type="number" step="any" id="beta" value="55">
               <span class="unit">deg</span>
               <span class="desc">Inclination of the slope</span>
             </div>
             <div class="input-row">
               <span class="sym">s</span>
-              <input type="number" step="any" id="s" value="0.3">
+              <input type="number" step="any" id="s" value="2.2">
               <span class="unit">m</span>
               <span class="desc">Thickness of surficial instability</span>
             </div>
             <div class="input-row">
               <span class="sym">&gamma;</span>
-              <input type="number" step="any" id="gamma" value="24">
+              <input type="number" step="any" id="gamma" value="26">
               <span class="unit">kN/m&sup3;</span>
               <span class="desc">Unit weight / density of rock</span>
             </div>
             <div class="input-row">
               <span class="sym">&alpha;</span>
-              <input type="number" step="any" id="alpha" value="25">
+              <input type="number" step="any" id="alpha" value="35">
               <span class="unit">deg</span>
               <span class="desc">Dip of the critical set of joints</span>
             </div>
             <div class="input-row">
               <span class="sym">JCS<sub>o</sub></span>
-              <input type="number" step="any" id="JCSo" value="5">
+              <input type="number" step="any" id="JCSo" value="26.67">
               <span class="unit">MPa</span>
               <span class="desc">Joint wall compressive strength</span>
             </div>
             <div class="input-row">
               <span class="sym">JRC<sub>o</sub></span>
-              <input type="number" step="any" id="JRCo" value="1">
+              <input type="number" step="any" id="JRCo" value="5">
               <span class="unit">&mdash;</span>
               <span class="desc">Joint roughness coefficient</span>
             </div>
             <div class="input-row">
               <span class="sym">C<sub>h</sub></span>
-              <input type="number" step="any" id="Ch" value="0.18">
+              <input type="number" step="any" id="Ch" value="0.12">
               <span class="unit">&mdash;</span>
               <span class="desc">Horizontal seismic coefficient</span>
             </div>
             <div class="input-row">
               <span class="sym">C<sub>v</sub></span>
-              <input type="number" step="any" id="Cv" value="0.12">
+              <input type="number" step="any" id="Cv" value="0.08">
               <span class="unit">&mdash;</span>
               <span class="desc">Vertical seismic coefficient</span>
             </div>
@@ -791,11 +791,11 @@
 
         <!-- 2. Site Environmental Level -->
         <section class="card">
-          <div class="section-head"><span class="sec-num">2</span> Site Environmental Level</div>
+          <div class="section-head"><span class="sec-num">2</span> Site Environmental Exposure </div>
           <div class="input-list">
             <div class="input-row">
               <span class="sym">t<sub>c</sub></span>
-              <input type="number" step="any" id="tc" value="2.4">
+              <input type="number" step="any" id="tc" value="1.75">
               <span class="unit">mm</span>
               <span class="desc">Sacrificial corrosion thickness on bar</span>
             </div>
@@ -808,21 +808,21 @@
           <div class="input-list">
             <div class="input-row">
               <span class="sym">i<sub>X</sub></span>
-              <input type="number" step="any" id="ix" value="3">
+              <input type="number" step="any" id="ix" value="2">
               <span class="unit">m</span>
-              <span class="desc">Horizontal anchor spacing</span>
+              <span class="desc">Horizontal anchor spacing on Slope </span>
             </div>
             <div class="input-row">
               <span class="sym">i<sub>Y</sub></span>
-              <input type="number" step="any" id="iy" value="3">
+              <input type="number" step="any" id="iy" value="2">
               <span class="unit">m</span>
-              <span class="desc">Vertical (slope) anchor spacing</span>
+              <span class="desc">Vertical anchor spacing on Slope </span>
             </div>
             <div class="input-row">
               <span class="sym">&epsilon;</span>
               <input type="number" step="any" id="epsilon" value="10">
               <span class="unit">deg</span>
-              <span class="desc">Bar inclination below horizontal</span>
+              <span class="desc">Bar inclination from the horizontal</span>
             </div>
             <div class="input-row">
               <span class="sym">&alpha;<sub>B</sub></span>
@@ -838,27 +838,27 @@
             </div>
             <div class="input-row">
               <span class="sym">&Phi;<sub>i</sub></span>
-              <input type="number" step="any" id="phii" value="18">
+              <input type="number" step="any" id="phii" value="19">
               <span class="unit">mm</span>
-              <span class="desc">Inner diameter (hollow bar = 0 if solid)</span>
+              <span class="desc">Inner diameter of anchor bar </span>
             </div>
             <div class="input-row">
               <span class="sym">&Phi;<sub>drill</sub></span>
-              <input type="number" step="any" id="phidrill" value="32">
+              <input type="number" step="any" id="phidrill" value="76">
               <span class="unit">mm</span>
-              <span class="desc">Borehole drilling diameter</span>
+              <span class="desc">Grout drill hole diameter</span>
             </div>
             <div class="input-row">
               <span class="sym">f<sub>y,tens</sub></span>
               <input type="number" step="any" id="fytensile" value="560">
               <span class="unit">MPa</span>
-              <span class="desc">Yield tensile stress of anchor steel</span>
+              <span class="desc">Yield tensile strength of anchor bar</span>
             </div>
             <div class="input-row">
               <span class="sym">&tau;<sub>lim</sub></span>
-              <input type="number" step="any" id="taulim" value="0.25">
+              <input type="number" step="any" id="taulim" value="0.10">
               <span class="unit">MPa</span>
-              <span class="desc">Ultimate grout-to-rock bond stress</span>
+              <span class="desc">Grout-Rock bond strength </span>
             </div>
             <div class="input-row">
               <span class="sym">L<sub>p</sub></span>
@@ -875,15 +875,15 @@
           <div class="input-list">
             <div class="input-row">
               <span class="sym">M<sub>0</sub></span>
-              <input type="number" step="any" id="M0" value="80">
+              <input type="number" step="any" id="M0" value="125">
               <span class="unit">kN</span>
               <span class="desc">Punch resistance (lab condition)</span>
             </div>
             <div class="input-row">
               <span class="sym">M<sub>mesh</sub></span>
-              <input type="number" step="any" id="Mmesh" value="33">
+              <input type="number" step="any" id="Mmesh" value="33.55">
               <span class="unit">kN</span>
-              <span class="desc">Punch resistance (slope condition)</span>
+              <span class="desc">Punch resistance (field condition)</span>
             </div>
           </div>
         </section>
@@ -896,7 +896,7 @@
               <span class="sym">&gamma;<sub>R</sub></span>
               <input type="number" step="any" id="gammaR" value="1.25">
               <span class="unit">&mdash;</span>
-              <span class="desc">Factor on resisting actions</span>
+              <span class="desc">Factor on Stabilizing actions</span>
             </div>
             <div class="input-row">
               <span class="sym">&gamma;<sub>D</sub></span>
@@ -904,9 +904,45 @@
               <span class="unit">&mdash;</span>
               <span class="desc">Factor on destabilizing actions</span>
             </div>
+
+<div class="input-row">
+  <span class="sym">&gamma;<sub>G</sub></span>
+  <input type="number" step="any" id="gammaG" readonly>
+  <span class="unit">&mdash;</span>
+  <span class="desc">Global Stability Factor</span>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const gammaRInput = document.getElementById('gammaR');
+    const gammaDInput = document.getElementById('gammaD') || document.getElementById('GammaD');
+    const gammaGInput = document.getElementById('gammaG');
+
+    function updateGammaG() {
+      if (!gammaGInput) return;
+
+      const val1 = parseFloat(gammaRInput?.value);
+      const val2 = parseFloat(gammaDInput?.value);
+
+      if (Number.isNaN(val1) || Number.isNaN(val2)) {
+        gammaGInput.value = '';
+        return;
+      }
+
+      gammaGInput.value = (val1 * val2).toFixed(2);
+      gammaGInput.dispatchEvent(new Event('input'));
+    }
+
+    gammaRInput?.addEventListener('input', updateGammaG);
+    gammaDInput?.addEventListener('input', updateGammaG);
+
+    updateGammaG();
+  });
+</script>
+
             <div class="input-row">
               <span class="sym">&gamma;<sub>mesh</sub></span>
-              <input type="number" step="any" id="gammamesh" value="1.50">
+              <input type="number" step="any" id="gammamesh" value="2.50">
               <span class="unit">&mdash;</span>
               <span class="desc">Factor on mesh punch resistance</span>
             </div>
@@ -914,13 +950,13 @@
               <span class="sym">&gamma;<sub>A</sub></span>
               <input type="number" step="any" id="gammaA" value="1.15">
               <span class="unit">&mdash;</span>
-              <span class="desc">Factor on anchor bar yield stress</span>
+              <span class="desc">Factor on anchor bar yield strength</span>
             </div>
             <div class="input-row">
               <span class="sym">&gamma;<sub>T</sub></span>
               <input type="number" step="any" id="gammaT" value="1.80">
               <span class="unit">&mdash;</span>
-              <span class="desc">Factor on grout-rock bond stress</span>
+              <span class="desc">Factor on grout-rock bond strength</span>
             </div>
           </div>
         </section>
@@ -947,7 +983,7 @@
             <div class="diagram-canvas">
               <svg id="svgSlope" viewBox="0 0 420 235" preserveAspectRatio="xMidYMid meet"></svg>
             </div>
-            <div class="diagram-caption">Figure 1 — Slope inclination (&beta;), surficial zone (s), anchor inclination (&epsilon;), and total length (L<sub>t</sub>) — redraws live.</div>
+            <div class="diagram-caption">Figure 1 — Slope inclination (&beta;), surficial zone (s), anchor inclination (&epsilon;), & total length (L<sub>t</sub>).</div>
           </div>
 
           <div class="diagram-box">
@@ -967,7 +1003,7 @@
 
         <div class="disclaimer">
   <strong>Disclaimer:</strong> Calculations are based on research studies and technical references cited in the Reference tab and are intended for preliminary geotechnical assessment. The authors accept no liability for errors or omissions. All parameters shall be independently verified by a qualified geotechnical engineer before construction.
-  <em>Calculations by: <strong style="color: #1d4ed8;">STABILIX_AK</strong></em>
+  <em><strong style="color: #464646;"> Developed By: Ankit Kumar (IIT ROORKEE)</strong></em>
 </div>
 
       </section>
@@ -1118,66 +1154,58 @@ function calculate() {
     const Fd = BD - BR; // kN
     const Md = Fd * Math.sin(beta - alpha); // kN
     const Mdv = Fd * Math.cos(beta - alpha); // kN
-    const P2 = Md * Math.cos(theta0) + Mdv * Math.sin(theta0); // kN
+    const P2 = Md * 1000 * Math.cos(theta0) + Mdv * Math.sin(theta0); // N
     const MeshDesign = Mmesh / gammamesh; // kN
     const FOS_Mesh = MeshDesign / Md;
     const MeshWorkingRate = (Md / MeshDesign) * 100; // %
 
     // ================= 4. NAIL LENGTH EVALUATION =================
     const Li = (s * gammaD) / Math.cos(theta0); // m
-    const P1 = Rstab * 1000 * Math.cos(rad(90) - theta0); // kN
-    const P2 = Md * 1000 * math.cos(theta0) + Mdv*math.sin(theta0); // N
+    const P1 = Rstab *1000* Math.cos(rad(90) - theta0); // N
     const P = Math.max(P1, P2); // N
-    const Ls = ((P * gammaT) / (Math.PI * phidrill * taulim)); // m
+    const Ls = ((P * gammaT) / (Math.PI * phidrill * taulim)) / 1000; // m
     const Lt = Ls + Li + Lp; // m
     const Lt_final = Math.round((Math.ceil(Lt * 100) / 100) / 0.5) * 0.5; // m
 
     // ================= RENDER KPI CARDS =================
-    const anchorPass = FOS_Slope >= 1.0 && AnchorWorkingRate <= 100;
-    const meshPass = FOS_Mesh >= 1.0 && MeshWorkingRate <= 100;
+    const anchorOK = FOS_Slope >= 1.0 && AnchorWorkingRate <= 100;
+    const meshOK = FOS_Mesh >= 1.0 && MeshWorkingRate <= 100;
 
     document.getElementById("kpiGrid").innerHTML = `
       <div class="kpi-card">
-        <div class="kpi-label">1. Anchor FOS (Slope)</div>
+        <div class="kpi-label">Anchor Analysis FOS </div>
         <div class="kpi-val">${fmt(FOS_Slope, 2)}</div>
         <div class="kpi-sub">
           <span>Work Rate: <b>${fmt(AnchorWorkingRate, 1)}%</b></span>
-          <span class="badge ${anchorPass ? 'badge-pass' : 'badge-fail'}">${anchorPass ? '✓ PASS' : '✗ CHECK'}</span>
+          <span class="badge ${anchorOK ? 'badge-pass' : 'badge-check'}">${anchorOK ? '✓ OK' : '✗ CHECK'}</span>
         </div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">2. Mesh Punch FOS</div>
+        <div class="kpi-label">Mesh Punch FOS</div>
         <div class="kpi-val">${fmt(FOS_Mesh, 2)}</div>
         <div class="kpi-sub">
           <span>Work Rate: <b>${fmt(MeshWorkingRate, 1)}%</b></span>
-          <span class="badge ${meshPass ? 'badge-pass' : 'badge-fail'}">${meshPass ? '✓ PASS' : '✗ CHECK'}</span>
+          <span class="badge ${meshOK ? 'badge-pass' : 'badge-check'}">${meshOK ? '✓ OK' : '✗ CHECK'}</span>
         </div>
+     
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">3. Required Stabilizing Force</div>
-        <div class="kpi-val">${fmt(Rstab, 2)} <span style="font-size:13px;font-weight:500;">kN</span></div>
-        <div class="kpi-sub">
-          <span>Capacity F<sub>yd</sub>: <b>${fmt(Fyd, 2)} kN</b></span>
-          <span class="badge badge-info">FOS<sub>anc</sub> ${fmt(FOS_anchor, 2)}</span>
-        </div>
-      </div>
-      <div class="kpi-card">
-        <div class="kpi-label">4. Design Nail Length L<sub>t</sub></div>
+        <div class="kpi-label">Design Nail Length L<sub>t</sub></div>
         <div class="kpi-val">${fmt(Lt_final, 2)} <span style="font-size:13px;font-weight:500;">m</span></div>
         <div class="kpi-sub">
-          <span>Theoretical: <b>${fmt(Lt, 2)} m</b></span>
-          <span class="badge badge-info">L<sub>s</sub> ${fmt(Ls, 2)}m</span>
+          <span>Theoretical Computed: <b>${fmt(Lt, 2)} m</b></span>
         </div>
       </div>
     `;
 
     // ================= RENDER CALCULATION TABLES =================
+
     document.getElementById("calcBody").innerHTML = `
       <!-- Block 1 -->
       <div class="calc-block">
         <div class="calc-block-head">
-          <span>1 — Anchor Bar &amp; Joint Shear Contribution</span>
-          <span class="badge badge-info">Barton-Bandis / Combined Shear-Tension</span>
+          <span>Analysis of Anchors and Utilization </span>
+          <!--<span class="badge badge-info">Barton-Bandis / Combined Shear-Tension</span>-->
         </div>
         <table class="calc-table">
           <tr>
@@ -1219,29 +1247,24 @@ function calculate() {
             <td class="col-param">Design Stabilization Resistance (F<sub>yd</sub>)</td>
             <td class="col-formula">F<sub>yk</sub> / &gamma;<sub>A</sub> &nbsp;(Pure Tensile T<sub>bar</sub> = ${fmt(TBar, 2)} kN)</td>
             <td class="col-result">${fmt(Fyd, 2)} kN</td>
-          </tr>
-        </table>
-      </div>
+         
 
-      <!-- Block 2 -->
-      <div class="calc-block">
-        <div class="calc-block-head">
-          <span>2 — Unstable Surficial Mass &amp; Global Slope Equilibrium</span>
-          <span class="badge ${anchorPass ? 'badge-pass' : 'badge-fail'}">FOS Slope = ${fmt(FOS_Slope, 2)}</span>
-        </div>
-        <table class="calc-table">
+      <!-- Block 1 continue-->
+
+              <table class="calc-table">
           <tr>
             <td class="col-param">Weight of Unstable Rock Prism (W)</td>
             <td class="col-formula">i<sub>X</sub> &middot; i<sub>Y</sub> &middot; s &middot; &gamma; = ${ix} &middot; ${iy} &middot; ${s} &middot; ${gamma}</td>
             <td class="col-result">${fmt(W / 1000, 2)} kN (${fmt(W, 0)} N)</td>
           </tr>
+
           <tr>
             <td class="col-param">Total Destabilizing / Driving Force (&tau;<sub>D</sub>)</td>
             <td class="col-formula">(W<sub>T</sub> + W<sub>HT</sub> + W<sub>VT</sub> + E<sub>T</sub> + E<sub>HT</sub> + E<sub>VT</sub>) / 1000</td>
             <td class="col-result">${fmt(tauD, 3)} kN</td>
           </tr>
           <tr>
-            <td class="col-param">Total Passive Resisting Force (&tau;<sub>S</sub>)</td>
+            <td class="col-param">Total Stabilizing / Resistive Force  (&tau;<sub>S</sub>)</td>
             <td class="col-formula">(W<sub>N</sub> + E<sub>VN</sub> &minus; E<sub>N</sub> &minus; E<sub>HN</sub> &minus; W<sub>HN</sub>) / 1000</td>
             <td class="col-result">${fmt(tauS, 3)} kN</td>
           </tr>
@@ -1251,18 +1274,19 @@ function calculate() {
             <td class="col-result">${fmt(Rstab, 3)} kN</td>
           </tr>
           <tr class="highlight-row">
-            <td class="col-param">Global Anchor Factor of Safety &amp; Utilization</td>
+            <td class="col-param">Anchor Factor of Safety &amp; Utilization</td>
             <td class="col-formula">FOS<sub>slope</sub> = (F<sub>yd</sub> + &tau;<sub>S</sub>) / &tau;<sub>D</sub> &nbsp;|&nbsp; Rate = R<sub>stab</sub> / F<sub>yd</sub></td>
             <td class="col-result">${fmt(FOS_Slope, 2)} (${fmt(AnchorWorkingRate, 1)}%)</td>
           </tr>
         </table>
       </div>
 
-      <!-- Block 3 -->
+      <!-- Block 2 Wire mesh facing -->
+
       <div class="calc-block">
         <div class="calc-block-head">
-          <span>3 — Wire Mesh Facing &amp; Inter-Anchor Block Punching</span>
-          <span class="badge ${meshPass ? 'badge-pass' : 'badge-fail'}">${shape} Block | FOS = ${fmt(FOS_Mesh, 2)}</span>
+          <span> Wire Mesh Analysis </span>
+          <!--<span class="badge ${meshOK ? 'badge-OK' : 'badge-check'}">${shape} Block | FOS = ${fmt(FOS_Mesh, 2)}</span>-->
         </div>
         <table class="calc-table">
           <tr>
@@ -1303,11 +1327,12 @@ function calculate() {
         </table>
       </div>
 
-      <!-- Block 4 -->
+      <!-- Block 4  Anchor / Nail Bond & Total Length Evaluation -->
+
       <div class="calc-block">
         <div class="calc-block-head">
-          <span>4 — Anchor / Nail Bond &amp; Total Length Evaluation</span>
-          <span class="badge badge-info">Adopt L<sub>t,final</sub> = ${fmt(Lt_final, 2)} m</span>
+          <span> Anchor Nail Length Estimation </span>
+          <!--<span class="badge badge-info">Adopt L<sub>t,final</sub> = ${fmt(Lt_final, 2)} m</span>-->
         </div>
         <table class="calc-table">
           <tr>
@@ -1316,7 +1341,7 @@ function calculate() {
             <td class="col-result">${fmt(Li, 3)} m</td>
           </tr>
           <tr>
-            <td class="col-param">Governing Axial Pullout Force (P)</td>
+            <td class="col-param">The Maximum Pullout Force exerted on anchor (P)</td>
             <td class="col-formula">max(P<sub>1</sub>, P<sub>2</sub>) = max(${fmt(P1, 2)}, ${fmt(P2, 2)}) kN</td>
             <td class="col-result">${fmt(P, 3)} kN</td>
           </tr>
