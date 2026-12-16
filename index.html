@@ -977,7 +977,7 @@
         <div class="diagrams-grid">
           <div class="diagram-box">
             <div class="diagram-head">
-              <span>A — Slope &amp; Anchor Cross-Section</span>
+              <span>Slope &amp; Anchor Cross-Section</span>
               <span id="diagSlopeMeta" style="font-family:var(--mono);font-weight:500;"></span>
             </div>
             <div class="diagram-canvas">
@@ -988,7 +988,7 @@
 
           <div class="diagram-box">
             <div class="diagram-head">
-              <span>B — Inter-Anchor Sliding Block</span>
+              <span>Inter-Anchor Sliding Block</span>
               <span id="diagBlockMeta" style="font-family:var(--mono);font-weight:500;"></span>
             </div>
             <div class="diagram-canvas">
@@ -1003,7 +1003,7 @@
 
         <div class="disclaimer">
   <strong>Disclaimer:</strong> Calculations are based on research studies and technical references cited in the Reference tab and are intended for preliminary geotechnical assessment. The authors accept no liability for errors or omissions. All parameters shall be independently verified by a qualified geotechnical engineer before construction.
-  <em><strong style="color: #464646;"> Developed By: Ankit Kumar (IIT ROORKEE)</strong></em>
+  <em><strong style="color: #464646;"> Developed By: Ankit Kumar (M.Tech)</strong></em>
 </div>
 
       </section>
@@ -1427,11 +1427,11 @@ function drawDiagrams(p) {
 
     <!-- Horizontal Reference at Toe for Beta -->
     <line x1="${x0}" y1="${y0}" x2="${x0 + 65}" y2="${y0}" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
-    <text x="${x0 + 36}" y="${y0 - 6}" font-size="11" font-family="monospace" fill="#0f2942" font-weight="bold">β=${p.betaDeg}°</text>
+    <text x="${x0 + 36}" y="${y0 - 10}" font-size="11" font-family="monospace" fill="#0f2942" font-weight="bold">β=${p.betaDeg}°</text>
 
     <!-- Horizontal Reference at Anchor Collar for Epsilon -->
     <line x1="${ax}" y1="${ay}" x2="${ax + 75}" y2="${ay}" stroke="#64748b" stroke-width="1" stroke-dasharray="3,3"/>
-    <text x="${ax + 52}" y="${ay - 5}" font-size="10.5" font-family="monospace" fill="#1d4ed8" font-weight="bold">ε=${p.epsilonDeg}°</text>
+    <text x="${ax + 55}" y="${ay - 6}" font-size="10.5" font-family="monospace" fill="#1d4ed8" font-weight="bold">ε=${p.epsilonDeg}°</text>
 
     <!-- Grout Bond Sleeve (Ls) -->
     <line x1="${axInt}" y1="${ayInt}" x2="${axEnd}" y2="${ayEnd}" stroke="#93c5fd" stroke-width="8" stroke-linecap="round"/>
@@ -1442,9 +1442,9 @@ function drawDiagrams(p) {
 
     <!-- Labels -->
     <text x="${(x0+x1)/2 - 58}" y="${(y0+y1)/2 - 14}" font-size="10.5" font-weight="bold" fill="#1d4ed8">Wire Mesh</text>
-    <text x="${x1 + 10}" y="${y1 + 18}" font-size="10.5" fill="#92400e" font-weight="bold">Unstable Zone (s=${p.s}m)</text>
-    <text x="${x1 + 10}" y="${y1 + 34}" font-size="10.5" fill="#475569">Stable Rock Mass</text>
-    <text x="${axInt + 6}" y="${ayEnd + 16}" font-size="11" font-family="monospace" fill="#0f2942" font-weight="bold">Lt = ${fmt(p.Lt_final, 2)} m (Ls=${fmt(p.Ls, 2)}m)</text>
+    <text x="${x1 + 30}" y="${y1 + 25}" font-size="10.5" fill="#92400e" font-weight="bold">Unstable Zone (s=${p.s}m)</text>
+    <text x="${x1 + 130}" y="${y1 + 60}" font-size="10.5" fill="#475569">Stable Rock Mass</text>
+    <text x="${axInt + 6}" y="${ayEnd + 26}" font-size="11" font-family="monospace" fill="#0f2942" font-weight="bold">Lt = ${fmt(p.Lt_final, 2)} m (Ls=${fmt(p.Ls, 2)}m)</text>
   `;
 
   // --- Figure 2: Inter-Anchor Sliding Block (Matching 420x235 ViewBox) ---
